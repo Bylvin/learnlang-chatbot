@@ -13,6 +13,12 @@ spring:
       chat:
         model: llama3.2:3b
 
+app:
+  telegram:
+    bot:
+      username: Learnlang_chatbot
+      token: [REDACTED]
+
 springdoc:
   show-actuator: true
   use-management-port: false
